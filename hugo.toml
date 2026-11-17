@@ -1,7 +1,7 @@
 baseURL = 'https://www.yduman.dev'
 title = "yduman.dev"
 theme = "hugo-coder"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 pagination.pagerSize = 20
 enableRobotsTXT = true

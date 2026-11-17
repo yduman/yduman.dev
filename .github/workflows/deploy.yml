@@ -19,8 +19,13 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
+      - name: Set up Dart Sass
+        uses: jdx/mise-action@v5
+        with:
+          cache: false
+
       - name: Build site
-        run: hugo --minify
+        run: mise exec -- hugo --minify
 
       - name: Deploy to GitHub Pages Repo
         uses: s0/git-publish-subdir-action@develop

@@ -13,7 +13,7 @@ I spoke at Rohde & Schwarz's internal DevInsights conference at their headquarte
 
 The event was internal-only, so no public recording is available.
 
-{{< figure src="/images/devinsights-2026.jpg" alt="Selfie at Rohde & Schwarz headquarters during DevInsights 2026" width="600px" >}}
+{{< figure src="/images/devinsights-talk-2026.png" alt="Picture of me while talking at Rohde & Schwarz headquarters during DevInsights 2026" width="600px" >}}
 
 [**Software Architektur im Stream — Folge 313: Best Practices für Agentic Coding**](https://software-architektur.tv/2026/05/27/episode313.html) _(Podcast, 2026-05-27)_
 
